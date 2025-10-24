@@ -1,0 +1,15 @@
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\obj\Debug\net8.0\Roteiro_07.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\obj\Debug\net8.0\Roteiro_07.AssemblyInfoInputs.cache
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\obj\Debug\net8.0\Roteiro_07.AssemblyInfo.cs
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\obj\Debug\net8.0\Roteiro_07.csproj.CoreCompileInputs.cache
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\obj\Debug\net8.0\Roteiro_07.sourcelink.json
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\bin\Debug\net8.0\Roteiro_07.exe
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\bin\Debug\net8.0\Roteiro_07.deps.json
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\bin\Debug\net8.0\Roteiro_07.runtimeconfig.json
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\bin\Debug\net8.0\Roteiro_07.dll
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\bin\Debug\net8.0\Roteiro_07.pdb
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\obj\Debug\net8.0\Roteiro_07.dll
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\obj\Debug\net8.0\refint\Roteiro_07.dll
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\obj\Debug\net8.0\Roteiro_07.pdb
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\obj\Debug\net8.0\Roteiro_07.genruntimeconfig.cache
+C:\Users\alunolab\source\repos\Roteiro_07\Roteiro_07\obj\Debug\net8.0\ref\Roteiro_07.dll
